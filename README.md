@@ -83,9 +83,17 @@ everywhere and the documents cannot drift from the measurements.
 
 ## Deliverables
 
-- `Final_Project_Report.docx` — Part 1 report (APA 7, 13 pages of content)
+**Part 1 — report and implementation**
+
+- `Final_Project_Report.docx` — APA 7, 13 pages of content, 9 references
 - `Source_Code_Documentation.docx` — annotated source with screenshots
+- `src/` and `results/` — the prototype and its raw measurements
+
+**Part 2 — presentation**
+
 - `Final_Project_Presentation.pptx` — 10 slides, narration script in the notes
+- `Final_Project_Presentation_Narrated.mp4` — the recorded oral presentation
+  (11:58, H.264/AAC)
 
 ## Reference
 
