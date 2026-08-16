@@ -1,0 +1,13 @@
+Equivalence across layouts
+  linked list            OK  (KE = 4966.207412)
+  AoS (objects)          OK  (KE = 4966.207412)
+  AoS (__slots__)        OK  (KE = 4966.207412)
+  AoS (NumPy struct)     OK  (KE = 4966.207412)
+  SoA (NumPy columns)    OK  (KE = 4966.207412)
+
+Layout properties
+  AoS field stride       48 bytes (record = 48 B, cache line = 64 B)
+  SoA field stride       8 bytes (contiguous)
+  identical payload      48000 bytes each
+
+All tests passed.

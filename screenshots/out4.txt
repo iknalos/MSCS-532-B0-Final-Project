@@ -1,0 +1,8 @@
+Building figures
+  wrote figures\fig1_taxonomy.png
+  wrote figures\fig2_layout_schematic.png
+  wrote figures\fig3_controlled_layout.png
+  wrote figures\fig4_stride.png
+  wrote figures\fig5_blocking.png
+  wrote figures\fig6_memory.png
+Done.

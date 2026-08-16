@@ -1,0 +1,44 @@
+NumPy 2.0.2 | record = 48 B/particle
+
+Experiment 1: end-to-end cost of each layout (locality + interpreter, confounded)
+        n layout                  KE ns/part  advance ns/part
+-------------------------------------------------------------
+    10000 linked list                 210.66           217.90
+    10000 AoS (objects)               195.77           189.18
+    10000 AoS (__slots__)             177.03           181.70
+    10000 AoS (NumPy struct)            4.12             3.72
+    10000 SoA (NumPy columns)           2.57             1.25
+
+   100000 linked list                 225.68           218.41
+   100000 AoS (objects)               194.12           206.04
+   100000 AoS (__slots__)             186.55           192.69
+   100000 AoS (NumPy struct)           10.41             3.97
+   100000 SoA (NumPy columns)           9.14             0.91
+
+  1000000 linked list                 214.20           229.50
+  1000000 AoS (objects)               193.19           207.79
+  1000000 AoS (__slots__)             194.06           197.54
+  1000000 AoS (NumPy struct)           14.58            19.63
+  1000000 SoA (NumPy columns)          13.06             5.86
+
+
+Experiment 2: layout only (AoS (NumPy struct) vs SoA (NumPy columns)), same NumPy code path
+        n  payload MiB    AoS ms    SoA ms  speedup  AoS useful  SoA GiB/s
+--------------------------------------------------------------------------
+     1000         0.05     0.012     0.009     1.22        0.50       2.36
+    10000         0.46     0.046     0.028     1.65        0.50       8.08
+   100000         4.58     0.734     0.572     1.28        0.50       3.91
+  1000000        45.78    14.584    10.406     1.40        0.50       2.15
+  4000000       183.10    72.973    43.296     1.69        0.50       2.06
+
+
+Experiment 3: memory footprint at 100,000 particles
+layout                  bytes/particle  vs payload  method
+----------------------------------------------------------
+linked list                      233.7       4.87x  tracemalloc peak
+AoS (objects)                    345.8       7.20x  tracemalloc peak
+AoS (__slots__)                  233.8       4.87x  tracemalloc peak
+AoS (NumPy struct)                48.0       1.00x  numpy nbytes
+SoA (NumPy columns)               48.0       1.00x  numpy nbytes
+
+Wrote CSVs to C:\Users\test\Projects\MSCS532_FinalProject\results
