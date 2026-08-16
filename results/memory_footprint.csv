@@ -1,0 +1,6 @@
+layout,n,measured_bytes,method,bytes_per_particle,payload_bytes_per_particle,overhead_factor
+linked list,100000,23374120,tracemalloc peak,233.7,48,4.87
+AoS (objects),100000,34575264,tracemalloc peak,345.8,48,7.2
+AoS (__slots__),100000,23375232,tracemalloc peak,233.8,48,4.87
+AoS (NumPy struct),100000,4800000,numpy nbytes,48.0,48,1.0
+SoA (NumPy columns),100000,4800000,numpy nbytes,48.0,48,1.0
